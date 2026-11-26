@@ -1,6 +1,8 @@
-# Deployment artifacts (never commit these)
 *.pem
 *.tar.gz
+
+# Study notes
+knowledgeVSproject.md
 
 # OS / editor
 .DS_Store
