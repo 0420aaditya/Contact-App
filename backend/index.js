@@ -23,7 +23,8 @@ app.get("/", (req, res) => {
 app.use("/auth", authRoute)
 app.use("/contacts", authMiddleware, contactRoute)
 
+connectToDb()
+
 app.listen(process.env.PORT, () => {
     console.log(`application is listening at port ${process.env.PORT}`)
-    connectToDb()
 })
